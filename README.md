@@ -1,4 +1,4 @@
-# Modern Pokédex — Tugas Praktikum 13 (Tekweb P10)
+# Modern Pokédex — Tugas Praktikum 10
 
 Aplikasi React yang mengambil dan menampilkan data Pokémon secara langsung dari **PokéAPI v2** (`https://pokeapi.co/api/v2/pokemon?limit=36`) dengan pendekatan *Technical Editorial / Collector's Index*.
 
